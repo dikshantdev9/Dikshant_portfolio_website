@@ -591,7 +591,9 @@
 
     .photos-module__CobqyW__photoCol {
         position: static;
-        max-width: 380px;
+        width: 100%;
+        max-width: 360px;
+        margin: 0 auto;
     }
 }
 

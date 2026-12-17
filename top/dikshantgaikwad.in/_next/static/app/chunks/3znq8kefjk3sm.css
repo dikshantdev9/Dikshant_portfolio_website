@@ -996,14 +996,15 @@
 @media (max-aspect-ratio: 6/5), (max-width: 900px) {
     .dots-module__CJz_gW__panel {
         top: auto;
-        bottom: clamp(82px, 12vh, 118px);
+        bottom: clamp(76px, 11vh, 108px);
         padding-top: 0;
-        padding-bottom: 0;
+        padding-bottom: 8px;
         flex-direction: column;
         align-items: stretch;
         gap: 12px;
-        max-height: 44svh;
+        max-height: 46svh;
         overflow-y: auto;
+        -webkit-overflow-scrolling: touch;
         pointer-events: auto
     }
     .dots-module__CJz_gW__left,
@@ -1013,11 +1014,23 @@
     .dots-module__CJz_gW__right {
         gap: 8px
     }
+    .dots-module__CJz_gW__lead {
+        font-size: clamp(20px, 5.5vw, 28px)
+    }
+    .dots-module__CJz_gW__note,
+    .dots-module__CJz_gW__work {
+        text-align: left
+    }
     .dots-module__CJz_gW__next {
         display: none
     }
+    .dots-module__CJz_gW__rail {
+        bottom: max(12px, env(safe-area-inset-bottom))
+    }
     .dots-module__CJz_gW__rail ol {
         overflow-x: auto;
+        gap: 14px;
+        padding-bottom: 2px;
         scrollbar-width: none
     }
     .dots-module__CJz_gW__rail ol::-webkit-scrollbar {
@@ -1028,6 +1041,16 @@
     }
     .dots-module__CJz_gW__caseScene[data-flip] .dots-module__CJz_gW__caseStage {
         order: 0
+    }
+}
+
+@media (max-width: 599px) {
+    .dots-module__CJz_gW__top {
+        gap: 10px;
+        font-size: 11px
+    }
+    .dots-module__CJz_gW__contacts {
+        gap: 10px
     }
 }
 
