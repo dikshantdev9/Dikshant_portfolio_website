@@ -1,5 +1,5 @@
 (globalThis.TURBOPACK || (globalThis.TURBOPACK = [])).push(["object" == typeof document ? document.currentScript : void 0, 65340, t => {
-    t.q("/_next/static/immutable/media/shapes.worker.22cge_62qj_5g.ts")
+    t.q("/_next/static/app/media/shapes.worker.22cge_62qj_5g.ts")
 }
     , 78801, t => {
         "use strict";

@@ -1,5 +1,5 @@
 (globalThis.TURBOPACK || (globalThis.TURBOPACK = [])).push(["object" == typeof document ? document.currentScript : void 0, {
-    otherChunks: ["static/immutable/chunks/25kvgcvbp6c14.js", "static/immutable/chunks/28fkf9f9btak4.js", "static/immutable/chunks/2f735mf7t2cqd.js", "static/immutable/chunks/2g0hj99ju2rv6.js"],
+    otherChunks: ["static/app/chunks/25kvgcvbp6c14.js", "static/app/chunks/28fkf9f9btak4.js", "static/app/chunks/2f735mf7t2cqd.js", "static/app/chunks/2g0hj99ju2rv6.js"],
     runtimeModuleIds: [94553]
 }]),
     (() => {

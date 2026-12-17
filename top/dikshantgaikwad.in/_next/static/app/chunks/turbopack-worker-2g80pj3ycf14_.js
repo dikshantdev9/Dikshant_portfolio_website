@@ -10,7 +10,7 @@
             }
         }
     };
-    importScripts("/_next/static/immutable/chunks/00neutkwhbl0.js");
+    importScripts("/_next/static/app/chunks/00neutkwhbl0.js");
 
     function loadModule(id) {
         const fn = modules.get(id);

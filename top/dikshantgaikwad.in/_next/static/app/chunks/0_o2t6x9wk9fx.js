@@ -96,7 +96,7 @@
         ])
     }
     , 81052, e => {
-        e.v(e.r(10914).default("static/immutable/chunks/turbopack-worker-2g80pj3ycf14_.js", ["static/immutable/chunks/08qvctnltfv_b.js", "static/immutable/chunks/turbopack-16967mhdfv0tk.js"]))
+        e.v(e.r(10914).default("static/app/chunks/turbopack-worker-2g80pj3ycf14_.js", ["static/app/chunks/08qvctnltfv_b.js", "static/app/chunks/turbopack-16967mhdfv0tk.js"]))
     }
     , 30988, e => {
         "use strict";

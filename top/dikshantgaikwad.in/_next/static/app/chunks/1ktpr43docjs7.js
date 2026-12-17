@@ -251,6 +251,6 @@
     }])
 }
 , 4435, e => {
-    e.v(t => Promise.all(["static/immutable/chunks/30h61hoq6fq-9.js"].map(t => e.l(t))).then(() => t(69430)))
+    e.v(t => Promise.all(["static/app/chunks/30h61hoq6fq-9.js"].map(t => e.l(t))).then(() => t(69430)))
 }
 ]);
